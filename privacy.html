@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#000000" />
+  <title>Privacy Policy — run-in</title>
+  <meta name="description" content="Privacy Policy for the run-in iOS and Android application." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>run-in</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+        <a href="delete-account.html">Delete Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <span class="eyebrow">Legal</span>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">How <strong>run-in</strong> collects, uses, protects, and deletes your information.</p>
+
+    <div class="meta-row">
+      <span><strong>Effective Date:</strong> November 27, 2026</span>
+      <span><strong>Last Updated:</strong> November 27, 2026</span>
+      <span><strong>Contact:</strong> <a href="mailto:masoncwardell@gmail.com">masoncwardell@gmail.com</a></span>
+    </div>
+
+    <div class="callout callout-accent">
+      <p class="callout-title">Core Privacy Commitments</p>
+      <ul>
+        <li><strong>No shared map:</strong> Your coordinates are never plotted on a map or shown to other users.</li>
+        <li><strong>No ads or cross-app tracking:</strong> We do not sell your personal data, share data with data brokers, or use third-party advertising SDKs.</li>
+        <li><strong>Mutual friends only:</strong> Proximity alerts only occur between mutually approved friends outside of active Mute Zones.</li>
+      </ul>
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>This Privacy Policy describes how Mason Wardell, developer and operator of the <strong>run-in</strong> mobile application ("<strong>run-in</strong>", "we", "our", or "us"), processes personal information when you use the <strong>run-in</strong> iOS or Android application and related web services (collectively, the "Service").</p>
+
+    <h2>2. Information We Collect</h2>
+    <p>We only collect data strictly necessary to operate <strong>run-in</strong>'s core features:</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Data Collected</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Account &amp; Profile</strong></td>
+            <td>Phone number (E.164 format), SHA-256 phone hash, display name, <code>@username</code>, optional profile photo, cosmetic preferences (ring color, suffix, member number), referral links.</td>
+            <td>Authenticate your account via SMS verification, create your profile, and connect you with friends.</td>
+          </tr>
+          <tr>
+            <td><strong>Precise Location</strong></td>
+            <td>Latitude, longitude, horizontal accuracy, and speed (readings with accuracy worse than 30 meters are discarded).</td>
+            <td>Evaluate real-time proximity relative to mutually approved friends and suppress alerts inside your Mute Zones.</td>
+          </tr>
+          <tr>
+            <td><strong>Mute Zones</strong></td>
+            <td>Saved center coordinates, radius, zone label, and optional per-friend targeting rules.</td>
+            <td>Prevent proximity notifications in areas you choose to mute (such as home, work, or school).</td>
+          </tr>
+          <tr>
+            <td><strong>Contacts (Optional)</strong></td>
+            <td>Cryptographic SHA-256 hashes of normalized contact phone numbers; invited phone numbers when you choose to invite a contact via SMS.</td>
+            <td>Identify which contacts already use <strong>run-in</strong>, calculate mutual connection counts, and attribute referrals.</td>
+          </tr>
+          <tr>
+            <td><strong>Device Sensors</strong></td>
+            <td>Compass/magnetometer, motion, and barometric/orientation readings.</td>
+            <td>Processed locally on your device to point the Magic Arrow toward an accepted nearby friend.</td>
+          </tr>
+          <tr>
+            <td><strong>Photos (Optional)</strong></td>
+            <td>Image you explicitly pick from your photo library.</td>
+            <td>Display your chosen avatar to friends. Camera and microphone access are disabled.</td>
+          </tr>
+          <tr>
+            <td><strong>Social &amp; Session Data</strong></td>
+            <td>Friendships, inner-circle status, snooze settings, run-in session acceptance/decline status, optional decline notes, general landmark context in run-in history, and safety reports.</td>
+            <td>Deliver run-in prompts, rescheduling, history summaries, blocking, and abuse moderation.</td>
+          </tr>
+          <tr>
+            <td><strong>Push Tokens</strong></td>
+            <td>Expo, Apple APNs, and Google FCM push notification tokens and device platform.</td>
+            <td>Deliver proximity alerts, friend requests, run-in updates, and contact-joined alerts.</td>
+          </tr>
+          <tr>
+            <td><strong>Subscriptions</strong></td>
+            <td>Subscription entitlement status, product tier, trial status, and anonymous/app user IDs via RevenueCat.</td>
+            <td>Unlock and verify <em>run-in, but Better</em> features. Payment cards are handled solely by Apple or Google.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. Prominent Disclosure: Background Location</h2>
+    <div class="callout">
+      <p><strong>run-in</strong> collects location data to detect when mutually approved friends are nearby and to respect your Mute Zones, <strong>even when the app is closed or not in use</strong> (if you grant "Always" / background location permission).</p>
+      <p>Your raw GPS coordinates are never shown on a map to other users. Location data is used solely to calculate proximity distance and direction during active sessions, and is never sold or shared for advertising. You can revoke background or foreground location permission at any time in your iOS or Android device settings, or sign out / delete your account.</p>
+    </div>
+
+    <h2>4. How We Handle Contacts &amp; Phone Numbers</h2>
+    <p>Granting Contacts permission is optional. If you grant access, <strong>run-in</strong> normalizes phone numbers on your device and computes one-way SHA-256 hashes before checking for matching registered users. When you tap to invite someone, your device opens your native SMS composer so you stay in control of every message sent, and a pending invite hash/phone record is saved so referral rewards can be credited if they join.</p>
+
+    <h2>5. How We Share Information</h2>
+    <p>We do <strong>not</strong> sell your personal information or share it with third-party advertisers. Information is shared only in the following limited ways:</p>
+    <ul>
+      <li><strong>With Approved Friends:</strong> Only mutually accepted friends can receive proximity alerts when you are nearby (outside Mute Zones), view your profile details (display name, username, avatar, cosmetics), or see directional guidance via the Magic Arrow after both of you accept a run-in.</li>
+      <li><strong>Service Providers (Subprocessors):</strong> We use trusted infrastructure providers strictly to run the app:
+        <ul>
+          <li><strong>Google Firebase Authentication:</strong> Phone number SMS OTP verification and authentication tokens.</li>
+          <li><strong>Supabase:</strong> Encrypted database hosting, PostGIS proximity evaluation, avatar storage, and backend functions.</li>
+          <li><strong>RevenueCat:</strong> Subscription status synchronization with Apple App Store and Google Play.</li>
+          <li><strong>Expo Push Service, Apple APNs &amp; Google FCM:</strong> Delivery of push notifications.</li>
+        </ul>
+      </li>
+      <li><strong>Safety &amp; Legal Compliance:</strong> We may retain or disclose information when required by law, valid legal process, or to protect the safety of users and investigate abuse, stalking, or harassment reports.</li>
+    </ul>
+
+    <h2>6. Data Security &amp; Retention</h2>
+    <ul>
+      <li><strong>Security:</strong> All data in transit is encrypted via TLS/HTTPS. Sensitive local session data is stored in encrypted device storage (iOS Keychain / Android Keystore via Expo SecureStore). Backend access is enforced via strict Row-Level Security (RLS) tied to authenticated user tokens.</li>
+      <li><strong>Retention:</strong> We retain your profile and social data only while your account remains active. Push tokens are removed upon sign-out or account deletion. Last-known coordinates are overwritten continuously as new readings arrive and are permanently purged when your account is deleted.</li>
+    </ul>
+
+    <h2>7. Account Deletion &amp; Your Privacy Rights</h2>
+    <p>You can permanently delete your account and personal data at any time:</p>
+    <ul>
+      <li><strong>In the app:</strong> Open <strong>Profile &rarr; Delete Account</strong> and confirm deletion. This immediately deletes your profile, friendships, Mute Zones, run-in history, push tokens, avatar file, and authentication record.</li>
+      <li><strong>Outside the app (Web Request):</strong> Visit our <a href="delete-account.html">Account &amp; Data Deletion page</a> to submit a deletion request by email.</li>
+    </ul>
+    <p>Depending on where you live (including the EEA, UK, California under CCPA/CPRA, and other US states), you may have the right to access, correct, export, or delete your personal data, withdraw consent for optional permissions, and not face discrimination for exercising your privacy rights. To submit any privacy request, email <a href="mailto:masoncwardell@gmail.com">masoncwardell@gmail.com</a>.</p>
+
+    <h2>8. Children's Privacy</h2>
+    <p><strong>run-in</strong> is not intended for children under the age of 13 (or under 16 in jurisdictions such as the EEA/UK where a higher age of digital consent applies). We do not knowingly collect personal information from children under these age thresholds. If you believe a minor has provided us with personal data, please contact <a href="mailto:masoncwardell@gmail.com">masoncwardell@gmail.com</a> so we can promptly delete the account.</p>
+
+    <h2>9. International Data Transfers</h2>
+    <p>Our infrastructure providers may process data in the United States and other jurisdictions. Where applicable, transfers are protected using standard contractual safeguards and industry-standard encryption.</p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last Updated" date at the top of this page and, for material changes, provide notice in the app or via our website.</p>
+
+    <h2>11. Contact Us</h2>
+    <p>If you have questions about this Privacy Policy or our data practices, contact us at <a href="mailto:masoncwardell@gmail.com">masoncwardell@gmail.com</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 run-in. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="support.html">Support</a>
+        <a href="delete-account.html">Delete Account</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#000000" />
+  <title>Account &amp; Data Deletion — run-in</title>
+  <meta name="description" content="How to permanently delete your run-in account and personal data in-app or via web request." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>run-in</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+        <a href="delete-account.html" aria-current="page">Delete Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <span class="eyebrow">Your Data Controls</span>
+    <h1>Account &amp; Data Deletion</h1>
+    <p class="subtitle">Permanent deletion instructions for <strong>run-in</strong> users on iOS and Android.</p>
+
+    <h2>Option 1: Delete Immediately Inside the App (Recommended)</h2>
+    <div class="callout">
+      <ol>
+        <li>Open the <strong>run-in</strong> app on your phone and sign in if prompted.</li>
+        <li>Go to the <strong>Profile</strong> tab.</li>
+        <li>Scroll down and tap <strong>Delete Account</strong>.</li>
+        <li>Complete both confirmation prompts to permanently erase your account.</li>
+      </ol>
+      <p>In-app deletion takes effect <strong>immediately</strong> and signs you out across your device.</p>
+    </div>
+
+    <h2>Option 2: Request Deletion Outside the App</h2>
+    <p>If you uninstalled <strong>run-in</strong> or can no longer access your device, you can request permanent deletion of your account and all associated data without reinstalling the app:</p>
+    <div class="callout callout-danger">
+      <p class="callout-title">Submit a Web/Email Deletion Request</p>
+      <p>Send an email to <a href="mailto:masoncwardell@gmail.com">masoncwardell@gmail.com</a> from an email address we can reply to, including your <strong>registered phone number</strong> (for ownership verification) and your <strong><code>@username</code></strong>. Once verified, we will permanently delete your account and confirm via email within <strong>7&ndash;30 days</strong>.</p>
+      <div class="btn-row">
+        <a class="btn btn-danger" href="mailto:masoncwardell@gmail.com?subject=run-in%20Account%20Deletion%20Request&amp;body=Please%20permanently%20delete%20my%20run-in%20account%20and%20associated%20data.%0A%0A%40username%3A%20%0ARegistered%20Phone%20Number%3A%20">Request Account Deletion</a>
+      </div>
+    </div>
+
+    <h2>What Data Is Deleted vs. Retained</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Action on Account Deletion</th>
+            <th>Timeline</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Profile, <code>@username</code>, phone number, phone hash, and Firebase Auth account</td>
+            <td><strong>Permanently deleted</strong></td>
+            <td>Immediate (in-app) or within 30 days (verified email request)</td>
+          </tr>
+          <tr>
+            <td>Profile avatar image</td>
+            <td><strong>Permanently deleted</strong> from cloud storage</td>
+            <td>Immediate (in-app) or within 30 days</td>
+          </tr>
+          <tr>
+            <td>Last-known location, Mute Zones, friendships, run-in sessions, run-in history, contact hashes, pending invites, and push tokens</td>
+            <td><strong>Permanently deleted</strong> via cascading database removal</td>
+            <td>Immediate (in-app) or within 30 days</td>
+          </tr>
+          <tr>
+            <td>App Store / Google Play purchase receipts</td>
+            <td><strong>Retained by Apple / Google</strong> for tax, fraud-prevention, and financial compliance</td>
+            <td>Per Apple / Google retention policies</td>
+          </tr>
+          <tr>
+            <td>Safety &amp; abuse moderation records (if applicable)</td>
+            <td>Minimal record may be retained only if necessary to prevent severe abuse, ban evasion, or comply with legal obligations</td>
+            <td>Up to 12 months or as required by law</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <p class="callout-title">Important Note About Subscriptions</p>
+      <p>Deleting your <strong>run-in</strong> account does <strong>not</strong> automatically cancel an active <em>run-in, but Better</em> subscription billed by Apple or Google. Remember to cancel your subscription in your iOS Settings or Google Play Subscriptions before or after deleting your account.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 run-in. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
